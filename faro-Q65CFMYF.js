@@ -1,1 +1,0 @@
-window.top!==window.self?import("./parte-D5EHEUST.js").then(({broadcastResponseToMainFrame:o})=>o()).catch(()=>{}):import("./parte-LJ3FPJUH.js").catch(()=>{let o=document.getElementById("root");o&&!o.childElementCount&&(o.textContent="No se pudo cargar Faro. Comprueba tu conexión y vuelve a abrir la aplicación.")});
